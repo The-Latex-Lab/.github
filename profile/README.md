@@ -1,6 +1,6 @@
 # TheLaTeXLab
 
-**Free LaTeX tools, which we are open-sourcing one by one, and LaTeX services by specialists.**
+**Free LaTeX tools, several of them open source, and LaTeX services by specialists.**
 
 [thelatexlab.com](https://thelatexlab.com/) | [Free tools](https://thelatexlab.com/tools/) | [help@thelatexlab.com](mailto:help@thelatexlab.com)
 
@@ -11,13 +11,9 @@ TheLaTeXLab (The LaTeX Lab) is a team of LaTeX specialists. We build free LaTeX 
 | Repository | What it is | Licence |
 |---|---|---|
 | [latex-resume](https://github.com/The-Latex-Lab/latex-resume) | The [LaTeX resume builder](https://thelatexlab.com/latex-resume-builder/) on our site. pdfLaTeX (TeX Live 2026) compiled to WebAssembly, running in the browser with no server. 7 [LaTeX resume and CV templates](https://thelatexlab.com/latex-resume/) | AGPL-3.0, templates MIT |
-| [word-to-latex](https://github.com/The-Latex-Lab/word-to-latex) | A free guide to Word to LaTeX and PDF to LaTeX conversion, journal templates, LaTeX errors and thesis formatting | Free for personal and educational use |
-
-Being opened next, one at a time:
-
-- The BibTeX and citation engine behind our [BibTeX generator](https://thelatexlab.com/bibtex-generator/) and [citation generator](https://thelatexlab.com/citation-generator/), as an npm package
-- The Citation API that our [Google Docs add-on](https://thelatexlab.com/google-docs-citation-generator/) and WordPress plugin use
-- The server behind [LaTeXdiff online](https://thelatexlab.com/latexdiff-online/)
+| [bibtex-generator](https://github.com/The-Latex-Lab/bibtex-generator) | The engine behind our [BibTeX generator](https://thelatexlab.com/bibtex-generator/) and [citation generator](https://thelatexlab.com/citation-generator/), as an [npm package](https://www.npmjs.com/package/@thelatexlab/bibtex-generator) and a command-line tool. BibTeX from DOIs, arXiv IDs, PubMed IDs and ISBNs, file conversion, and references in 8 citation styles | Apache-2.0 |
+| [latexdiff-api](https://github.com/The-Latex-Lab/latexdiff-api) | The server behind [LaTeXdiff online](https://thelatexlab.com/latexdiff-online/). Compares two versions of a LaTeX document or project with latexdiff, through a web API you run in Docker | Apache-2.0 |
+| [word-to-latex](https://github.com/The-Latex-Lab/word-to-latex) | Converts Word files to LaTeX with Pandoc: commands, a filter that fixes captions, labels, cross-references and image sizes, and a tested example | MIT |
 
 ## Free tools
 
