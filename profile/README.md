@@ -26,7 +26,7 @@ All at [thelatexlab.com/tools](https://thelatexlab.com/tools/). No account neede
 
 ## LaTeX services
 
-When you need a professional help. Every document is done by a LaTeX specialist and compiled before delivery. We work with researchers and PhD students in 40+ countries, and with universities, journals and publishers.
+When you need professional help. Every document is done by a LaTeX specialist and compiled before delivery. We work with researchers and PhD students in 40+ countries, and with universities, journals and publishers.
 
 ### For researchers and students
 
